@@ -1,4 +1,4 @@
-# GlobalMatch Assistant
+# HR tech
 
 外国人エンジニアと日本企業をつなぐ人材紹介業務のための、小さな自動化ツール群。
 
